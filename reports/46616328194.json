@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "radar": "COİN RADAR",
+  "market": "OKX USDT perpetual",
+  "generated_at": "2026-12-01T12:25:00+03:00",
+  "source_run_id": "46616328194",
+  "scanned_count": 90,
+  "qualified_count": 9,
+  "listed_count": 9,
+  "excluded_or_unavailable_count": 81,
+  "results": [
+    {
+      "symbol": "RIVER-USDT-SWAP",
+      "max5": 12.72,
+      "n2": 22,
+      "count": 24,
+      "n3": 15,
+      "max15": 22.91,
+      "vol1h": 33000000.0,
+      "spread": 0.055
+    },
+    {
+      "symbol": "BTW-USDT-SWAP",
+      "max5": 10.8,
+      "n2": 17,
+      "count": 24,
+      "n3": 16,
+      "max15": 14.2,
+      "vol1h": 23400000.0,
+      "spread": 0.023
+    },
+    {
+      "symbol": "GRVT-USDT-SWAP",
+      "max5": 8.7,
+      "n2": 12,
+      "count": 24,
+      "n3": 7,
+      "max15": 8.7,
+      "vol1h": 926000.0,
+      "spread": 0.038
+    },
+    {
+      "symbol": "VANA-USDT-SWAP",
+      "max5": 5.43,
+      "n2": 11,
+      "count": 24,
+      "n3": 5,
+      "max15": 6.9,
+      "vol1h": 679000.0,
+      "spread": 0.031
+    },
+    {
+      "symbol": "NES-USDT-SWAP",
+      "max5": 3.82,
+      "n2": 11,
+      "count": 24,
+      "n3": 4,
+      "max15": 6.68,
+      "vol1h": 1400000.0,
+      "spread": 0.119
+    },
+    {
+      "symbol": "PIEVERSE-USDT-SWAP",
+      "max5": 3.93,
+      "n2": 3,
+      "count": 24,
+      "n3": 2,
+      "max15": 4.24,
+      "vol1h": 4400000.0,
+      "spread": 0.009
+    },
+    {
+      "symbol": "BERA-USDT-SWAP",
+      "max5": 3.28,
+      "n2": 3,
+      "count": 24,
+      "n3": 2,
+      "max15": 5.46,
+      "vol1h": 941000.0,
+      "spread": 0.036
+    },
+    {
+      "symbol": "AKE-USDT-SWAP",
+      "max5": 7.02,
+      "n2": 3,
+      "count": 24,
+      "n3": 1,
+      "max15": 7.02,
+      "vol1h": 1400000.0,
+      "spread": 0.115
+    },
+    {
+      "symbol": "CASHCAT-USDT-SWAP",
+      "max5": 3.02,
+      "n2": 3,
+      "count": 24,
+      "n3": 1,
+      "max15": 4.95,
+      "vol1h": 615000.0,
+      "spread": 0.103
+    }
+  ],
+  "values_precision": "original_printed_report",
+  "volume_is_rounded": true,
+  "schedule_timezone": "Europe/Istanbul",
+  "schedule_hours": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20
+  ],
+  "daily_report_count": 4
+}
