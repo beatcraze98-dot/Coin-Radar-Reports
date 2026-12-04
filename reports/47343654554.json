@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "radar": "COİN RADAR",
+  "market": "OKX USDT perpetual",
+  "generated_at": "2026-12-04T16:25:00+03:00",
+  "source_run_id": "47343654554",
+  "scanned_count": 90,
+  "qualified_count": 10,
+  "listed_count": 10,
+  "excluded_or_unavailable_count": 80,
+  "results": [
+    {
+      "symbol": "RIVER-USDT-SWAP",
+      "max5": 5.6,
+      "n2": 19,
+      "count": 24,
+      "n3": 6,
+      "max15": 9.71,
+      "vol1h": 7400000.0,
+      "spread": 0.012
+    },
+    {
+      "symbol": "STRK-USDT-SWAP",
+      "max5": 5.2,
+      "n2": 5,
+      "count": 24,
+      "n3": 2,
+      "max15": 5.78,
+      "vol1h": 14100000.0,
+      "spread": 0.028
+    },
+    {
+      "symbol": "STABLE-USDT-SWAP",
+      "max5": 2.6,
+      "n2": 8,
+      "count": 24,
+      "n3": 0,
+      "max15": 4.37,
+      "vol1h": 937000.0,
+      "spread": 0.12
+    },
+    {
+      "symbol": "BIGTIME-USDT-SWAP",
+      "max5": 2.91,
+      "n2": 6,
+      "count": 24,
+      "n3": 0,
+      "max15": 4.16,
+      "vol1h": 1200000.0,
+      "spread": 0.04
+    },
+    {
+      "symbol": "ALGO-USDT-SWAP",
+      "max5": 3.0,
+      "n2": 4,
+      "count": 24,
+      "n3": 1,
+      "max15": 4.11,
+      "vol1h": 3500000.0,
+      "spread": 0.029
+    },
+    {
+      "symbol": "INIT-USDT-SWAP",
+      "max5": 2.57,
+      "n2": 5,
+      "count": 24,
+      "n3": 0,
+      "max15": 3.92,
+      "vol1h": 745000.0,
+      "spread": 0.026
+    },
+    {
+      "symbol": "AKE-USDT-SWAP",
+      "max5": 3.12,
+      "n2": 3,
+      "count": 24,
+      "n3": 1,
+      "max15": 5.46,
+      "vol1h": 1300000.0,
+      "spread": 0.051
+    },
+    {
+      "symbol": "SNXX-USDT-SWAP",
+      "max5": 2.62,
+      "n2": 4,
+      "count": 24,
+      "n3": 0,
+      "max15": 3.23,
+      "vol1h": 4800000.0,
+      "spread": 0.041
+    },
+    {
+      "symbol": "PIEVERSE-USDT-SWAP",
+      "max5": 2.79,
+      "n2": 3,
+      "count": 24,
+      "n3": 0,
+      "max15": 3.8,
+      "vol1h": 3200000.0,
+      "spread": 0.019
+    },
+    {
+      "symbol": "O-USDT-SWAP",
+      "max5": 2.44,
+      "n2": 3,
+      "count": 24,
+      "n3": 0,
+      "max15": 3.92,
+      "vol1h": 524000.0,
+      "spread": 0.098
+    }
+  ],
+  "values_precision": "original_printed_report",
+  "volume_is_rounded": true,
+  "schedule_timezone": "Europe/Istanbul",
+  "schedule_hours": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20
+  ],
+  "daily_report_count": 4
+}
