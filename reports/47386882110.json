@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "radar": "COİN RADAR",
+  "market": "OKX USDT perpetual",
+  "generated_at": "2026-12-04T20:25:00+03:00",
+  "source_run_id": "47386882110",
+  "scanned_count": 90,
+  "qualified_count": 13,
+  "listed_count": 10,
+  "excluded_or_unavailable_count": 77,
+  "results": [
+    {
+      "symbol": "BTW-USDT-SWAP",
+      "max5": 7.15,
+      "n2": 10,
+      "count": 24,
+      "n3": 7,
+      "max15": 8.31,
+      "vol1h": 9100000.0,
+      "spread": 0.033
+    },
+    {
+      "symbol": "MMT-USDT-SWAP",
+      "max5": 4.98,
+      "n2": 14,
+      "count": 24,
+      "n3": 4,
+      "max15": 7.46,
+      "vol1h": 1400000.0,
+      "spread": 0.089
+    },
+    {
+      "symbol": "SNXX-USDT-SWAP",
+      "max5": 4.28,
+      "n2": 14,
+      "count": 24,
+      "n3": 4,
+      "max15": 6.23,
+      "vol1h": 6600000.0,
+      "spread": 0.036
+    },
+    {
+      "symbol": "RIVER-USDT-SWAP",
+      "max5": 5.56,
+      "n2": 10,
+      "count": 24,
+      "n3": 4,
+      "max15": 7.1,
+      "vol1h": 4900000.0,
+      "spread": 0.013
+    },
+    {
+      "symbol": "MEME-USDT-SWAP",
+      "max5": 5.39,
+      "n2": 8,
+      "count": 24,
+      "n3": 2,
+      "max15": 8.19,
+      "vol1h": 4600000.0,
+      "spread": 0.027
+    },
+    {
+      "symbol": "SOXL-USDT-SWAP",
+      "max5": 2.39,
+      "n2": 7,
+      "count": 24,
+      "n3": 0,
+      "max15": 3.89,
+      "vol1h": 111700000.0,
+      "spread": 0.025
+    },
+    {
+      "symbol": "BIGTIME-USDT-SWAP",
+      "max5": 3.06,
+      "n2": 4,
+      "count": 24,
+      "n3": 1,
+      "max15": 3.37,
+      "vol1h": 504000.0,
+      "spread": 0.041
+    },
+    {
+      "symbol": "PIEVERSE-USDT-SWAP",
+      "max5": 3.31,
+      "n2": 2,
+      "count": 24,
+      "n3": 1,
+      "max15": 3.31,
+      "vol1h": 1700000.0,
+      "spread": 0.018
+    },
+    {
+      "symbol": "AKE-USDT-SWAP",
+      "max5": 2.79,
+      "n2": 3,
+      "count": 24,
+      "n3": 0,
+      "max15": 4.15,
+      "vol1h": 1800000.0,
+      "spread": 0.018
+    },
+    {
+      "symbol": "ANTHROPIC-USDT-SWAP",
+      "max5": 2.85,
+      "n2": 3,
+      "count": 24,
+      "n3": 0,
+      "max15": 3.72,
+      "vol1h": 45800000.0,
+      "spread": 0.008
+    }
+  ],
+  "values_precision": "original_printed_report",
+  "volume_is_rounded": true,
+  "schedule_timezone": "Europe/Istanbul",
+  "schedule_hours": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20
+  ],
+  "daily_report_count": 5
+}
