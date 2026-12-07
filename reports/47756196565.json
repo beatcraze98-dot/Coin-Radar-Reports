@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "radar": "COİN RADAR",
+  "market": "OKX USDT perpetual",
+  "generated_at": "2026-12-07T08:25:00+03:00",
+  "source_run_id": "47756196565",
+  "scanned_count": 90,
+  "qualified_count": 8,
+  "listed_count": 8,
+  "excluded_or_unavailable_count": 82,
+  "results": [
+    {
+      "symbol": "BTW-USDT-SWAP",
+      "max5": 3.58,
+      "n2": 9,
+      "count": 24,
+      "n3": 2,
+      "max15": 4.55,
+      "vol1h": 2500000.0,
+      "spread": 0.085
+    },
+    {
+      "symbol": "STRK-USDT-SWAP",
+      "max5": 2.82,
+      "n2": 9,
+      "count": 24,
+      "n3": 0,
+      "max15": 5.3,
+      "vol1h": 22100000.0,
+      "spread": 0.017
+    },
+    {
+      "symbol": "LAB-USDT-SWAP",
+      "max5": 3.45,
+      "n2": 5,
+      "count": 24,
+      "n3": 1,
+      "max15": 4.6,
+      "vol1h": 1300000.0,
+      "spread": 0.044
+    },
+    {
+      "symbol": "MINIMAX-USDT-SWAP",
+      "max5": 4.54,
+      "n2": 4,
+      "count": 24,
+      "n3": 1,
+      "max15": 6.58,
+      "vol1h": 2900000.0,
+      "spread": 0.086
+    },
+    {
+      "symbol": "JELLYJELLY-USDT-SWAP",
+      "max5": 4.72,
+      "n2": 2,
+      "count": 24,
+      "n3": 2,
+      "max15": 6.46,
+      "vol1h": 554000.0,
+      "spread": 0.125
+    },
+    {
+      "symbol": "MUBARAK-USDT-SWAP",
+      "max5": 2.26,
+      "n2": 3,
+      "count": 24,
+      "n3": 0,
+      "max15": 4.46,
+      "vol1h": 1500000.0,
+      "spread": 0.069
+    },
+    {
+      "symbol": "ZHIPU-USDT-SWAP",
+      "max5": 2.99,
+      "n2": 2,
+      "count": 24,
+      "n3": 0,
+      "max15": 2.99,
+      "vol1h": 1100000.0,
+      "spread": 0.086
+    },
+    {
+      "symbol": "ESP-USDT-SWAP",
+      "max5": 2.67,
+      "n2": 2,
+      "count": 24,
+      "n3": 0,
+      "max15": 4.06,
+      "vol1h": 1600000.0,
+      "spread": 0.072
+    }
+  ],
+  "values_precision": "original_printed_report",
+  "volume_is_rounded": true,
+  "schedule_timezone": "Europe/Istanbul",
+  "schedule_hours": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20
+  ],
+  "daily_report_count": 3
+}
