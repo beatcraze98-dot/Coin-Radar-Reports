@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "radar": "COİN RADAR",
+  "market": "OKX USDT perpetual",
+  "generated_at": "2026-12-08T04:25:00+03:00",
+  "source_run_id": "47962453285",
+  "scanned_count": 90,
+  "qualified_count": 7,
+  "listed_count": 7,
+  "excluded_or_unavailable_count": 83,
+  "results": [
+    {
+      "symbol": "ZETA-USDT-SWAP",
+      "max5": 14.65,
+      "n2": 13,
+      "count": 24,
+      "n3": 10,
+      "max15": 26.55,
+      "vol1h": 3700000.0,
+      "spread": 0.107
+    },
+    {
+      "symbol": "AZTEC-USDT-SWAP",
+      "max5": 5.74,
+      "n2": 5,
+      "count": 24,
+      "n3": 3,
+      "max15": 8.3,
+      "vol1h": 1100000.0,
+      "spread": 0.09
+    },
+    {
+      "symbol": "KAITO-USDT-SWAP",
+      "max5": 3.24,
+      "n2": 6,
+      "count": 24,
+      "n3": 2,
+      "max15": 5.05,
+      "vol1h": 3600000.0,
+      "spread": 0.081
+    },
+    {
+      "symbol": "KORU-USDT-SWAP",
+      "max5": 2.54,
+      "n2": 6,
+      "count": 24,
+      "n3": 0,
+      "max15": 5.08,
+      "vol1h": 5600000.0,
+      "spread": 0.014
+    },
+    {
+      "symbol": "MINIMAX-USDT-SWAP",
+      "max5": 3.84,
+      "n2": 2,
+      "count": 24,
+      "n3": 1,
+      "max15": 3.98,
+      "vol1h": 1700000.0,
+      "spread": 0.045
+    },
+    {
+      "symbol": "XPL-USDT-SWAP",
+      "max5": 3.8,
+      "n2": 1,
+      "count": 24,
+      "n3": 1,
+      "max15": 4.19,
+      "vol1h": 1500000.0,
+      "spread": 0.039
+    },
+    {
+      "symbol": "STRK-USDT-SWAP",
+      "max5": 2.53,
+      "n2": 2,
+      "count": 24,
+      "n3": 0,
+      "max15": 4.49,
+      "vol1h": 9800000.0,
+      "spread": 0.018
+    }
+  ],
+  "values_precision": "original_printed_report",
+  "volume_is_rounded": true,
+  "schedule_timezone": "Europe/Istanbul",
+  "schedule_hours": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20
+  ],
+  "daily_report_count": 2
+}
