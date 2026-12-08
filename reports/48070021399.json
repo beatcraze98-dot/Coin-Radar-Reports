@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "radar": "COİN RADAR",
+  "market": "OKX USDT perpetual",
+  "generated_at": "2026-12-08T16:26:00+03:00",
+  "source_run_id": "48070021399",
+  "scanned_count": 90,
+  "qualified_count": 11,
+  "listed_count": 10,
+  "excluded_or_unavailable_count": 79,
+  "results": [
+    {
+      "symbol": "ZETA-USDT-SWAP",
+      "max5": 18.96,
+      "n2": 23,
+      "count": 24,
+      "n3": 21,
+      "max15": 25.93,
+      "vol1h": 9800000.0,
+      "spread": 0.104
+    },
+    {
+      "symbol": "EDEN-USDT-SWAP",
+      "max5": 6.79,
+      "n2": 21,
+      "count": 24,
+      "n3": 13,
+      "max15": 8.54,
+      "vol1h": 12600000.0,
+      "spread": 0.015
+    },
+    {
+      "symbol": "RIVER-USDT-SWAP",
+      "max5": 5.51,
+      "n2": 17,
+      "count": 24,
+      "n3": 10,
+      "max15": 6.69,
+      "vol1h": 7200000.0,
+      "spread": 0.055
+    },
+    {
+      "symbol": "INIT-USDT-SWAP",
+      "max5": 4.56,
+      "n2": 16,
+      "count": 24,
+      "n3": 6,
+      "max15": 6.37,
+      "vol1h": 3300000.0,
+      "spread": 0.031
+    },
+    {
+      "symbol": "NMR-USDT-SWAP",
+      "max5": 4.37,
+      "n2": 11,
+      "count": 24,
+      "n3": 5,
+      "max15": 7.08,
+      "vol1h": 2000000.0,
+      "spread": 0.11
+    },
+    {
+      "symbol": "H-USDT-SWAP",
+      "max5": 8.61,
+      "n2": 10,
+      "count": 24,
+      "n3": 3,
+      "max15": 8.61,
+      "vol1h": 606000.0,
+      "spread": 0.058
+    },
+    {
+      "symbol": "BTW-USDT-SWAP",
+      "max5": 3.11,
+      "n2": 6,
+      "count": 24,
+      "n3": 1,
+      "max15": 5.49,
+      "vol1h": 2600000.0,
+      "spread": 0.059
+    },
+    {
+      "symbol": "ENA-USDT-SWAP",
+      "max5": 7.43,
+      "n2": 4,
+      "count": 24,
+      "n3": 1,
+      "max15": 7.5,
+      "vol1h": 13600000.0,
+      "spread": 0.011
+    },
+    {
+      "symbol": "PIEVERSE-USDT-SWAP",
+      "max5": 3.04,
+      "n2": 4,
+      "count": 24,
+      "n3": 1,
+      "max15": 5.45,
+      "vol1h": 8400000.0,
+      "spread": 0.03
+    },
+    {
+      "symbol": "AKE-USDT-SWAP",
+      "max5": 2.73,
+      "n2": 4,
+      "count": 24,
+      "n3": 0,
+      "max15": 4.94,
+      "vol1h": 692000.0,
+      "spread": 0.017
+    }
+  ],
+  "values_precision": "original_printed_report",
+  "volume_is_rounded": true,
+  "schedule_timezone": "Europe/Istanbul",
+  "schedule_hours": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20
+  ],
+  "daily_report_count": 5
+}
