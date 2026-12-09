@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "radar": "COİN RADAR",
+  "market": "OKX USDT perpetual",
+  "generated_at": "2026-12-09T12:25:00+03:00",
+  "source_run_id": "48270605982",
+  "scanned_count": 90,
+  "qualified_count": 11,
+  "listed_count": 10,
+  "excluded_or_unavailable_count": 79,
+  "results": [
+    {
+      "symbol": "ZETA-USDT-SWAP",
+      "max5": 9.82,
+      "n2": 24,
+      "count": 24,
+      "n3": 22,
+      "max15": 23.21,
+      "vol1h": 6600000.0,
+      "spread": 0.077
+    },
+    {
+      "symbol": "EDEN-USDT-SWAP",
+      "max5": 5.95,
+      "n2": 21,
+      "count": 24,
+      "n3": 11,
+      "max15": 8.95,
+      "vol1h": 11600000.0,
+      "spread": 0.03
+    },
+    {
+      "symbol": "TRUST-USDT-SWAP",
+      "max5": 7.08,
+      "n2": 16,
+      "count": 24,
+      "n3": 7,
+      "max15": 7.16,
+      "vol1h": 2100000.0,
+      "spread": 0.047
+    },
+    {
+      "symbol": "BTW-USDT-SWAP",
+      "max5": 4.15,
+      "n2": 13,
+      "count": 24,
+      "n3": 5,
+      "max15": 7.41,
+      "vol1h": 2900000.0,
+      "spread": 0.033
+    },
+    {
+      "symbol": "KAT-USDT-SWAP",
+      "max5": 10.81,
+      "n2": 7,
+      "count": 24,
+      "n3": 3,
+      "max15": 10.81,
+      "vol1h": 7000000.0,
+      "spread": 0.032
+    },
+    {
+      "symbol": "AKE-USDT-SWAP",
+      "max5": 5.44,
+      "n2": 2,
+      "count": 24,
+      "n3": 1,
+      "max15": 5.44,
+      "vol1h": 610000.0,
+      "spread": 0.039
+    },
+    {
+      "symbol": "ONDO-USDT-SWAP",
+      "max5": 5.11,
+      "n2": 2,
+      "count": 24,
+      "n3": 1,
+      "max15": 5.11,
+      "vol1h": 2900000.0,
+      "spread": 0.044
+    },
+    {
+      "symbol": "RIVER-USDT-SWAP",
+      "max5": 2.81,
+      "n2": 3,
+      "count": 24,
+      "n3": 0,
+      "max15": 3.61,
+      "vol1h": 1500000.0,
+      "spread": 0.017
+    },
+    {
+      "symbol": "PONS-USDT-SWAP",
+      "max5": 2.59,
+      "n2": 2,
+      "count": 24,
+      "n3": 0,
+      "max15": 3.73,
+      "vol1h": 1500000.0,
+      "spread": 0.041
+    },
+    {
+      "symbol": "PIEVERSE-USDT-SWAP",
+      "max5": 2.58,
+      "n2": 2,
+      "count": 24,
+      "n3": 0,
+      "max15": 3.28,
+      "vol1h": 3500000.0,
+      "spread": 0.007
+    }
+  ],
+  "values_precision": "original_printed_report",
+  "volume_is_rounded": true,
+  "schedule_timezone": "Europe/Istanbul",
+  "schedule_hours": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20
+  ],
+  "daily_report_count": 4
+}
