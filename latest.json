@@ -2,92 +2,112 @@
   "schema_version": 1,
   "radar": "COİN RADAR",
   "market": "OKX USDT perpetual",
-  "generated_at": "2026-12-10T16:25:00+03:00",
-  "source_run_id": "48556139669",
+  "generated_at": "2026-12-10T20:25:00+03:00",
+  "source_run_id": "48603997276",
   "scanned_count": 90,
-  "qualified_count": 8,
-  "listed_count": 8,
-  "excluded_or_unavailable_count": 82,
+  "qualified_count": 13,
+  "listed_count": 10,
+  "excluded_or_unavailable_count": 77,
   "results": [
     {
-      "symbol": "ZETA-USDT-SWAP",
-      "max5": 8.32,
-      "n2": 19,
+      "symbol": "SHELL-USDT-SWAP",
+      "max5": 9.14,
+      "n2": 23,
       "count": 24,
-      "n3": 14,
-      "max15": 12.56,
-      "vol1h": 2500000.0,
-      "spread": 0.058
-    },
-    {
-      "symbol": "UMA-USDT-SWAP",
-      "max5": 6.1,
-      "n2": 21,
-      "count": 24,
-      "n3": 13,
-      "max15": 8.66,
-      "vol1h": 4300000.0,
-      "spread": 0.072
-    },
-    {
-      "symbol": "EDEN-USDT-SWAP",
-      "max5": 8.19,
-      "n2": 17,
-      "count": 24,
-      "n3": 8,
-      "max15": 10.44,
-      "vol1h": 20400000.0,
-      "spread": 0.037
+      "n3": 17,
+      "max15": 14.37,
+      "vol1h": 3400000.0,
+      "spread": 0.085
     },
     {
       "symbol": "STRN-USDT-SWAP",
-      "max5": 4.04,
+      "max5": 7.49,
+      "n2": 15,
+      "count": 24,
+      "n3": 10,
+      "max15": 13.42,
+      "vol1h": 1900000.0,
+      "spread": 0.073
+    },
+    {
+      "symbol": "INIT-USDT-SWAP",
+      "max5": 18.64,
+      "n2": 15,
+      "count": 24,
+      "n3": 6,
+      "max15": 18.64,
+      "vol1h": 913000.0,
+      "spread": 0.014
+    },
+    {
+      "symbol": "UMA-USDT-SWAP",
+      "max5": 4.46,
+      "n2": 13,
+      "count": 24,
+      "n3": 7,
+      "max15": 7.69,
+      "vol1h": 2700000.0,
+      "spread": 0.077
+    },
+    {
+      "symbol": "PONS-USDT-SWAP",
+      "max5": 3.61,
+      "n2": 15,
+      "count": 24,
+      "n3": 3,
+      "max15": 5.57,
+      "vol1h": 2700000.0,
+      "spread": 0.018
+    },
+    {
+      "symbol": "EDEN-USDT-SWAP",
+      "max5": 4.12,
       "n2": 11,
       "count": 24,
       "n3": 4,
-      "max15": 7.46,
-      "vol1h": 2700000.0,
-      "spread": 0.054
+      "max15": 5.96,
+      "vol1h": 4000000.0,
+      "spread": 0.016
     },
     {
-      "symbol": "CAP-USDT-SWAP",
-      "max5": 3.52,
-      "n2": 3,
+      "symbol": "SNXX-USDT-SWAP",
+      "max5": 3.35,
+      "n2": 6,
+      "count": 24,
+      "n3": 2,
+      "max15": 4.65,
+      "vol1h": 1300000.0,
+      "spread": 0.038
+    },
+    {
+      "symbol": "APE-USDT-SWAP",
+      "max5": 3.35,
+      "n2": 6,
+      "count": 24,
+      "n3": 2,
+      "max15": 4.51,
+      "vol1h": 670000.0,
+      "spread": 0.019
+    },
+    {
+      "symbol": "STRK-USDT-SWAP",
+      "max5": 3.93,
+      "n2": 7,
       "count": 24,
       "n3": 1,
-      "max15": 3.66,
-      "vol1h": 773000.0,
+      "max15": 4.32,
+      "vol1h": 13400000.0,
+      "spread": 0.023
+    },
+    {
+      "symbol": "SOXL-USDT-SWAP",
+      "max5": 3.72,
+      "n2": 7,
+      "count": 24,
+      "n3": 1,
+      "max15": 5.2,
+      "vol1h": 70500000.0,
       "spread": 0.03
-    },
-    {
-      "symbol": "RIVER-USDT-SWAP",
-      "max5": 2.66,
-      "n2": 4,
-      "count": 24,
-      "n3": 0,
-      "max15": 4.0,
-      "vol1h": 2600000.0,
-      "spread": 0.029
-    },
-    {
-      "symbol": "BTW-USDT-SWAP",
-      "max5": 2.45,
-      "n2": 3,
-      "count": 24,
-      "n3": 0,
-      "max15": 2.79,
-      "vol1h": 2900000.0,
-      "spread": 0.004
-    },
-    {
-      "symbol": "PIEVERSE-USDT-SWAP",
-      "max5": 2.32,
-      "n2": 2,
-      "count": 24,
-      "n3": 0,
-      "max15": 3.7,
-      "vol1h": 3800000.0,
-      "spread": 0.005
     }
   ],
   "values_precision": "original_printed_report",
@@ -101,5 +121,5 @@
     16,
     20
   ],
-  "daily_report_count": 5
+  "daily_report_count": 6
 }
