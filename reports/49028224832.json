@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "radar": "COİN RADAR",
+  "market": "OKX USDT perpetual",
+  "generated_at": "2026-12-13T00:25:00+03:00",
+  "source_run_id": "49028224832",
+  "scanned_count": 71,
+  "qualified_count": 3,
+  "listed_count": 3,
+  "excluded_or_unavailable_count": 68,
+  "results": [
+    {
+      "symbol": "MON-USDT-SWAP",
+      "max5": 5.72,
+      "n2": 15,
+      "count": 24,
+      "n3": 6,
+      "max15": 8.25,
+      "vol1h": 11300000.0,
+      "spread": 0.014
+    },
+    {
+      "symbol": "STRN-USDT-SWAP",
+      "max5": 2.21,
+      "n2": 3,
+      "count": 24,
+      "n3": 0,
+      "max15": 4.75,
+      "vol1h": 747000.0,
+      "spread": 0.012
+    },
+    {
+      "symbol": "PONS-USDT-SWAP",
+      "max5": 3.32,
+      "n2": 1,
+      "count": 24,
+      "n3": 1,
+      "max15": 4.4,
+      "vol1h": 1900000.0,
+      "spread": 0.007
+    }
+  ],
+  "values_precision": "original_printed_report",
+  "volume_is_rounded": true,
+  "schedule_timezone": "Europe/Istanbul",
+  "schedule_hours": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20
+  ],
+  "daily_report_count": 1
+}
