@@ -2,42 +2,52 @@
   "schema_version": 1,
   "radar": "COİN RADAR",
   "market": "OKX USDT perpetual",
-  "generated_at": "2026-12-13T00:25:00+03:00",
-  "source_run_id": "49028224832",
-  "scanned_count": 71,
-  "qualified_count": 3,
-  "listed_count": 3,
-  "excluded_or_unavailable_count": 68,
+  "generated_at": "2026-12-13T04:25:00+03:00",
+  "source_run_id": "49051012485",
+  "scanned_count": 70,
+  "qualified_count": 4,
+  "listed_count": 4,
+  "excluded_or_unavailable_count": 66,
   "results": [
     {
-      "symbol": "MON-USDT-SWAP",
-      "max5": 5.72,
-      "n2": 15,
+      "symbol": "PIEVERSE-USDT-SWAP",
+      "max5": 4.54,
+      "n2": 17,
       "count": 24,
-      "n3": 6,
-      "max15": 8.25,
-      "vol1h": 11300000.0,
-      "spread": 0.014
+      "n3": 12,
+      "max15": 10.8,
+      "vol1h": 21000000.0,
+      "spread": 0.008
     },
     {
-      "symbol": "STRN-USDT-SWAP",
-      "max5": 2.21,
-      "n2": 3,
+      "symbol": "BTW-USDT-SWAP",
+      "max5": 4.31,
+      "n2": 5,
       "count": 24,
-      "n3": 0,
-      "max15": 4.75,
-      "vol1h": 747000.0,
-      "spread": 0.012
+      "n3": 1,
+      "max15": 5.7,
+      "vol1h": 6100000.0,
+      "spread": 0.022
     },
     {
-      "symbol": "PONS-USDT-SWAP",
-      "max5": 3.32,
+      "symbol": "EDEN-USDT-SWAP",
+      "max5": 3.21,
       "n2": 1,
       "count": 24,
       "n3": 1,
-      "max15": 4.4,
-      "vol1h": 1900000.0,
-      "spread": 0.007
+      "max15": 3.31,
+      "vol1h": 1100000.0,
+      "spread": 0.011
+    },
+    {
+      "symbol": "RIVER-USDT-SWAP",
+      "max5": 2.56,
+      "n2": 2,
+      "count": 24,
+      "n3": 0,
+      "max15": 4.1,
+      "vol1h": 4000000.0,
+      "spread": 0.009
     }
   ],
   "values_precision": "original_printed_report",
@@ -51,5 +61,5 @@
     16,
     20
   ],
-  "daily_report_count": 1
+  "daily_report_count": 2
 }
