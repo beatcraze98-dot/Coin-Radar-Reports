@@ -2,8 +2,8 @@
   "schema_version": 1,
   "radar": "COİN RADAR",
   "market": "OKX USDT perpetual",
-  "generated_at": "2026-12-16T00:25:00+03:00",
-  "source_run_id": "49651257450",
+  "generated_at": "2026-12-16T04:25:00+03:00",
+  "source_run_id": "49692632266",
   "scanned_count": 90,
   "qualified_count": 5,
   "listed_count": 5,
@@ -11,53 +11,53 @@
   "results": [
     {
       "symbol": "EDEN-USDT-SWAP",
-      "max5": 3.91,
-      "n2": 18,
+      "max5": 3.22,
+      "n2": 8,
       "count": 24,
-      "n3": 6,
-      "max15": 5.3,
-      "vol1h": 2300000.0,
-      "spread": 0.036
+      "n3": 3,
+      "max15": 5.07,
+      "vol1h": 2600000.0,
+      "spread": 0.037
+    },
+    {
+      "symbol": "MEME-USDT-SWAP",
+      "max5": 4.26,
+      "n2": 4,
+      "count": 24,
+      "n3": 3,
+      "max15": 5.31,
+      "vol1h": 1800000.0,
+      "spread": 0.029
     },
     {
       "symbol": "BASED-USDT-SWAP",
-      "max5": 4.66,
-      "n2": 7,
-      "count": 24,
-      "n3": 3,
-      "max15": 7.52,
-      "vol1h": 2400000.0,
-      "spread": 0.078
-    },
-    {
-      "symbol": "RIVER-USDT-SWAP",
-      "max5": 2.54,
-      "n2": 4,
-      "count": 24,
-      "n3": 0,
-      "max15": 4.66,
-      "vol1h": 3500000.0,
-      "spread": 0.024
-    },
-    {
-      "symbol": "SOXS-USDT-SWAP",
-      "max5": 4.68,
-      "n2": 1,
+      "max5": 3.61,
+      "n2": 5,
       "count": 24,
       "n3": 1,
-      "max15": 5.29,
-      "vol1h": 9000000.0,
+      "max15": 4.46,
+      "vol1h": 2100000.0,
+      "spread": 0.087
+    },
+    {
+      "symbol": "BTW-USDT-SWAP",
+      "max5": 3.23,
+      "n2": 3,
+      "count": 24,
+      "n3": 1,
+      "max15": 4.51,
+      "vol1h": 3300000.0,
+      "spread": 0.034
+    },
+    {
+      "symbol": "KORU-USDT-SWAP",
+      "max5": 3.79,
+      "n2": 2,
+      "count": 24,
+      "n3": 1,
+      "max15": 4.8,
+      "vol1h": 6800000.0,
       "spread": 0.019
-    },
-    {
-      "symbol": "SOXL-USDT-SWAP",
-      "max5": 4.6,
-      "n2": 1,
-      "count": 24,
-      "n3": 1,
-      "max15": 5.17,
-      "vol1h": 73000000.0,
-      "spread": 0.033
     }
   ],
   "values_precision": "original_printed_report",
@@ -71,5 +71,5 @@
     16,
     20
   ],
-  "daily_report_count": 1
+  "daily_report_count": 2
 }
