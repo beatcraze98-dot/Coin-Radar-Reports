@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "radar": "COİN RADAR",
+  "market": "OKX USDT perpetual",
+  "generated_at": "2026-12-19T16:26:00+03:00",
+  "source_run_id": "50492867556",
+  "scanned_count": 90,
+  "qualified_count": 6,
+  "listed_count": 6,
+  "excluded_or_unavailable_count": 84,
+  "results": [
+    {
+      "symbol": "MMT-USDT-SWAP",
+      "max5": 8.15,
+      "n2": 14,
+      "count": 24,
+      "n3": 7,
+      "max15": 10.0,
+      "vol1h": 28800000.0,
+      "spread": 0.048
+    },
+    {
+      "symbol": "JELLYJELLY-USDT-SWAP",
+      "max5": 4.97,
+      "n2": 10,
+      "count": 24,
+      "n3": 3,
+      "max15": 7.17,
+      "vol1h": 798000.0,
+      "spread": 0.097
+    },
+    {
+      "symbol": "INIT-USDT-SWAP",
+      "max5": 3.94,
+      "n2": 10,
+      "count": 24,
+      "n3": 3,
+      "max15": 6.13,
+      "vol1h": 9600000.0,
+      "spread": 0.022
+    },
+    {
+      "symbol": "O-USDT-SWAP",
+      "max5": 3.04,
+      "n2": 4,
+      "count": 24,
+      "n3": 1,
+      "max15": 4.41,
+      "vol1h": 2000000.0,
+      "spread": 0.064
+    },
+    {
+      "symbol": "NOT-USDT-SWAP",
+      "max5": 3.45,
+      "n2": 1,
+      "count": 24,
+      "n3": 1,
+      "max15": 5.14,
+      "vol1h": 632000.0,
+      "spread": 0.069
+    },
+    {
+      "symbol": "EDEN-USDT-SWAP",
+      "max5": 2.82,
+      "n2": 2,
+      "count": 24,
+      "n3": 0,
+      "max15": 4.04,
+      "vol1h": 2300000.0,
+      "spread": 0.013
+    }
+  ],
+  "values_precision": "original_printed_report",
+  "volume_is_rounded": true,
+  "schedule_timezone": "Europe/Istanbul",
+  "schedule_hours": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20
+  ],
+  "daily_report_count": 4
+}
