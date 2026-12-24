@@ -2,62 +2,62 @@
   "schema_version": 1,
   "radar": "COİN RADAR",
   "market": "OKX USDT perpetual",
-  "generated_at": "2026-12-24T03:42:00+03:00",
-  "source_run_id": "51475463362",
-  "scanned_count": 90,
+  "generated_at": "2026-12-24T08:25:00+03:00",
+  "source_run_id": "51517561776",
+  "scanned_count": 89,
   "qualified_count": 5,
   "listed_count": 5,
-  "excluded_or_unavailable_count": 85,
+  "excluded_or_unavailable_count": 84,
   "results": [
     {
-      "symbol": "BTW-USDT-SWAP",
-      "max5": 7.39,
-      "n2": 15,
+      "symbol": "INIT-USDT-SWAP",
+      "max5": 4.58,
+      "n2": 9,
       "count": 24,
-      "n3": 12,
-      "max15": 10.33,
-      "vol1h": 9000000.0,
-      "spread": 0.009
+      "n3": 2,
+      "max15": 6.26,
+      "vol1h": 5400000.0,
+      "spread": 0.015
+    },
+    {
+      "symbol": "BTW-USDT-SWAP",
+      "max5": 4.01,
+      "n2": 9,
+      "count": 24,
+      "n3": 2,
+      "max15": 5.44,
+      "vol1h": 4800000.0,
+      "spread": 0.029
     },
     {
       "symbol": "GPRO-USDT-SWAP",
-      "max5": 11.67,
-      "n2": 17,
+      "max5": 2.93,
+      "n2": 3,
       "count": 24,
-      "n3": 6,
-      "max15": 11.67,
-      "vol1h": 1800000.0,
-      "spread": 0.1
-    },
-    {
-      "symbol": "O-USDT-SWAP",
-      "max5": 5.35,
-      "n2": 12,
-      "count": 24,
-      "n3": 6,
-      "max15": 7.35,
-      "vol1h": 1700000.0,
-      "spread": 0.108
-    },
-    {
-      "symbol": "INIT-USDT-SWAP",
-      "max5": 4.42,
-      "n2": 5,
-      "count": 24,
-      "n3": 2,
-      "max15": 5.19,
-      "vol1h": 2200000.0,
-      "spread": 0.014
+      "n3": 0,
+      "max15": 4.32,
+      "vol1h": 826000.0,
+      "spread": 0.059
     },
     {
       "symbol": "HOME-USDT-SWAP",
-      "max5": 2.8,
-      "n2": 1,
+      "max5": 2.54,
+      "n2": 2,
       "count": 24,
       "n3": 0,
-      "max15": 3.89,
-      "vol1h": 1400000.0,
-      "spread": 0.025
+      "max15": 2.93,
+      "vol1h": 1900000.0,
+      "spread": 0.013
+    },
+    {
+      "symbol": "O-USDT-SWAP",
+      "max5": 2.68,
+      "n2": 2,
+      "count": 24,
+      "n3": 0,
+      "max15": 4.1,
+      "vol1h": 829000.0,
+      "spread": 0.104
     }
   ],
   "values_precision": "original_printed_report",
@@ -71,5 +71,5 @@
     16,
     20
   ],
-  "daily_report_count": 2
+  "daily_report_count": 3
 }
