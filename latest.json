@@ -2,52 +2,62 @@
   "schema_version": 1,
   "radar": "COİN RADAR",
   "market": "OKX USDT perpetual",
-  "generated_at": "2026-12-25T00:25:00+03:00",
-  "source_run_id": "51669753260",
-  "scanned_count": 87,
-  "qualified_count": 4,
-  "listed_count": 4,
-  "excluded_or_unavailable_count": 83,
+  "generated_at": "2026-12-25T03:37:00+03:00",
+  "source_run_id": "51695216916",
+  "scanned_count": 89,
+  "qualified_count": 5,
+  "listed_count": 5,
+  "excluded_or_unavailable_count": 84,
   "results": [
     {
-      "symbol": "BTW-USDT-SWAP",
-      "max5": 4.15,
-      "n2": 12,
+      "symbol": "O-USDT-SWAP",
+      "max5": 4.96,
+      "n2": 4,
       "count": 24,
-      "n3": 4,
-      "max15": 7.47,
-      "vol1h": 3900000.0,
-      "spread": 0.023
-    },
-    {
-      "symbol": "CAP-USDT-SWAP",
-      "max5": 6.41,
-      "n2": 6,
-      "count": 24,
-      "n3": 2,
-      "max15": 6.94,
-      "vol1h": 1700000.0,
-      "spread": 0.011
-    },
-    {
-      "symbol": "GALA-USDT-SWAP",
-      "max5": 6.03,
-      "n2": 5,
-      "count": 24,
-      "n3": 1,
-      "max15": 6.91,
-      "vol1h": 1600000.0,
-      "spread": 0.1
+      "n3": 3,
+      "max15": 4.96,
+      "vol1h": 755000.0,
+      "spread": 0.098
     },
     {
       "symbol": "INIT-USDT-SWAP",
-      "max5": 3.07,
-      "n2": 5,
+      "max5": 5.68,
+      "n2": 7,
       "count": 24,
       "n3": 1,
-      "max15": 4.37,
-      "vol1h": 1600000.0,
-      "spread": 0.047
+      "max15": 7.88,
+      "vol1h": 3400000.0,
+      "spread": 0.004
+    },
+    {
+      "symbol": "GALA-USDT-SWAP",
+      "max5": 5.45,
+      "n2": 3,
+      "count": 24,
+      "n3": 1,
+      "max15": 6.33,
+      "vol1h": 1800000.0,
+      "spread": 0.104
+    },
+    {
+      "symbol": "BTW-USDT-SWAP",
+      "max5": 3.59,
+      "n2": 3,
+      "count": 24,
+      "n3": 1,
+      "max15": 4.14,
+      "vol1h": 3500000.0,
+      "spread": 0.023
+    },
+    {
+      "symbol": "ZEC-USDT-SWAP",
+      "max5": 4.19,
+      "n2": 2,
+      "count": 24,
+      "n3": 1,
+      "max15": 4.72,
+      "vol1h": 64599999.99999999,
+      "spread": 0.001
     }
   ],
   "values_precision": "original_printed_report",
@@ -61,5 +71,5 @@
     16,
     20
   ],
-  "daily_report_count": 1
+  "daily_report_count": 2
 }
