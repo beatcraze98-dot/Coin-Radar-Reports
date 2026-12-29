@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "radar": "COİN RADAR",
+  "market": "OKX USDT perpetual",
+  "generated_at": "2026-12-29T04:25:00+03:00",
+  "source_run_id": "52424995520",
+  "scanned_count": 90,
+  "qualified_count": 6,
+  "listed_count": 6,
+  "excluded_or_unavailable_count": 84,
+  "results": [
+    {
+      "symbol": "BTW-USDT-SWAP",
+      "max5": 8.46,
+      "n2": 20,
+      "count": 24,
+      "n3": 15,
+      "max15": 14.78,
+      "vol1h": 10400000.0,
+      "spread": 0.032
+    },
+    {
+      "symbol": "INIT-USDT-SWAP",
+      "max5": 6.07,
+      "n2": 13,
+      "count": 24,
+      "n3": 6,
+      "max15": 8.46,
+      "vol1h": 2700000.0,
+      "spread": 0.081
+    },
+    {
+      "symbol": "HOME-USDT-SWAP",
+      "max5": 4.17,
+      "n2": 10,
+      "count": 24,
+      "n3": 2,
+      "max15": 5.52,
+      "vol1h": 12300000.0,
+      "spread": 0.022
+    },
+    {
+      "symbol": "H-USDT-SWAP",
+      "max5": 7.44,
+      "n2": 6,
+      "count": 24,
+      "n3": 3,
+      "max15": 8.25,
+      "vol1h": 911000.0,
+      "spread": 0.021
+    },
+    {
+      "symbol": "SAHARA-USDT-SWAP",
+      "max5": 3.14,
+      "n2": 3,
+      "count": 24,
+      "n3": 1,
+      "max15": 3.77,
+      "vol1h": 604000.0,
+      "spread": 0.046
+    },
+    {
+      "symbol": "AKE-USDT-SWAP",
+      "max5": 4.52,
+      "n2": 2,
+      "count": 24,
+      "n3": 1,
+      "max15": 6.41,
+      "vol1h": 547000.0,
+      "spread": 0.051
+    }
+  ],
+  "values_precision": "original_printed_report",
+  "volume_is_rounded": true,
+  "schedule_timezone": "Europe/Istanbul",
+  "schedule_hours": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20
+  ],
+  "daily_report_count": 2
+}
