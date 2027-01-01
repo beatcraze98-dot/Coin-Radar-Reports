@@ -2,112 +2,112 @@
   "schema_version": 1,
   "radar": "COİN RADAR",
   "market": "OKX USDT perpetual",
-  "generated_at": "2027-01-01T20:26:00+03:00",
-  "source_run_id": "53172985086",
-  "scanned_count": 81,
+  "generated_at": "2027-01-02T00:25:00+03:00",
+  "source_run_id": "53202017197",
+  "scanned_count": 74,
   "qualified_count": 14,
   "listed_count": 10,
-  "excluded_or_unavailable_count": 67,
+  "excluded_or_unavailable_count": 60,
   "results": [
     {
-      "symbol": "POPCAT-USDT-SWAP",
-      "max5": 5.07,
-      "n2": 17,
+      "symbol": "CNPY-USDT-SWAP",
+      "max5": 3.67,
+      "n2": 7,
       "count": 24,
-      "n3": 11,
-      "max15": 9.18,
-      "vol1h": 4300000.0,
-      "spread": 0.062
-    },
-    {
-      "symbol": "BTW-USDT-SWAP",
-      "max5": 4.36,
-      "n2": 19,
-      "count": 24,
-      "n3": 8,
-      "max15": 9.51,
-      "vol1h": 5200000.0,
-      "spread": 0.032
-    },
-    {
-      "symbol": "TURBO-USDT-SWAP",
-      "max5": 8.84,
-      "n2": 12,
-      "count": 24,
-      "n3": 7,
-      "max15": 14.32,
-      "vol1h": 8000000.0,
-      "spread": 0.079
+      "n3": 3,
+      "max15": 7.2,
+      "vol1h": 1200000.0,
+      "spread": 0.064
     },
     {
       "symbol": "BICO-USDT-SWAP",
-      "max5": 3.82,
-      "n2": 12,
-      "count": 24,
-      "n3": 6,
-      "max15": 6.77,
-      "vol1h": 4900000.0,
-      "spread": 0.011
-    },
-    {
-      "symbol": "RIVER-USDT-SWAP",
-      "max5": 6.24,
-      "n2": 9,
-      "count": 24,
-      "n3": 4,
-      "max15": 8.02,
-      "vol1h": 8600000.0,
-      "spread": 0.035
-    },
-    {
-      "symbol": "CNPY-USDT-SWAP",
-      "max5": 4.55,
+      "max5": 7.17,
       "n2": 6,
       "count": 24,
       "n3": 2,
-      "max15": 5.47,
-      "vol1h": 801000.0,
-      "spread": 0.118
+      "max15": 10.37,
+      "vol1h": 4099999.9999999995,
+      "spread": 0.044
+    },
+    {
+      "symbol": "BTW-USDT-SWAP",
+      "max5": 3.86,
+      "n2": 8,
+      "count": 24,
+      "n3": 1,
+      "max15": 6.61,
+      "vol1h": 3600000.0,
+      "spread": 0.036
+    },
+    {
+      "symbol": "POPCAT-USDT-SWAP",
+      "max5": 4.43,
+      "n2": 3,
+      "count": 24,
+      "n3": 2,
+      "max15": 4.43,
+      "vol1h": 1000000.0,
+      "spread": 0.032
     },
     {
       "symbol": "TRIA-USDT-SWAP",
-      "max5": 6.04,
-      "n2": 5,
-      "count": 24,
-      "n3": 2,
-      "max15": 6.04,
-      "vol1h": 674000.0,
-      "spread": 0.035
-    },
-    {
-      "symbol": "PIEVERSE-USDT-SWAP",
-      "max5": 3.73,
-      "n2": 4,
-      "count": 24,
-      "n3": 1,
-      "max15": 4.16,
-      "vol1h": 3100000.0,
-      "spread": 0.017
-    },
-    {
-      "symbol": "CASHCAT-USDT-SWAP",
-      "max5": 3.41,
+      "max5": 4.67,
       "n2": 2,
       "count": 24,
       "n3": 1,
-      "max15": 4.39,
-      "vol1h": 532000.0,
-      "spread": 0.077
+      "max15": 4.67,
+      "vol1h": 525000.0,
+      "spread": 0.035
     },
     {
-      "symbol": "VVV-USDT-SWAP",
-      "max5": 2.8,
-      "n2": 3,
+      "symbol": "ACU-USDT-SWAP",
+      "max5": 6.41,
+      "n2": 1,
       "count": 24,
-      "n3": 0,
-      "max15": 4.38,
-      "vol1h": 4800000.0,
-      "spread": 0.026
+      "n3": 1,
+      "max15": 7.51,
+      "vol1h": 521000.0,
+      "spread": 0.036
+    },
+    {
+      "symbol": "TAO-USDT-SWAP",
+      "max5": 5.05,
+      "n2": 1,
+      "count": 24,
+      "n3": 1,
+      "max15": 6.07,
+      "vol1h": 7900000.0,
+      "spread": 0.007
+    },
+    {
+      "symbol": "WLD-USDT-SWAP",
+      "max5": 4.93,
+      "n2": 1,
+      "count": 24,
+      "n3": 1,
+      "max15": 5.86,
+      "vol1h": 11700000.0,
+      "spread": 0.046
+    },
+    {
+      "symbol": "LIT-USDT-SWAP",
+      "max5": 4.79,
+      "n2": 1,
+      "count": 24,
+      "n3": 1,
+      "max15": 5.71,
+      "vol1h": 3100000.0,
+      "spread": 0.033
+    },
+    {
+      "symbol": "XPL-USDT-SWAP",
+      "max5": 3.96,
+      "n2": 1,
+      "count": 24,
+      "n3": 1,
+      "max15": 5.16,
+      "vol1h": 1100000.0,
+      "spread": 0.043
     }
   ],
   "values_precision": "original_printed_report",
@@ -121,5 +121,5 @@
     16,
     20
   ],
-  "daily_report_count": 6
+  "daily_report_count": 1
 }
