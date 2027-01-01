@@ -2,72 +2,72 @@
   "schema_version": 1,
   "radar": "COİN RADAR",
   "market": "OKX USDT perpetual",
-  "generated_at": "2027-01-01T04:25:00+03:00",
-  "source_run_id": "53068962153",
+  "generated_at": "2027-01-01T08:25:00+03:00",
+  "source_run_id": "53094291973",
   "scanned_count": 90,
   "qualified_count": 6,
   "listed_count": 6,
   "excluded_or_unavailable_count": 84,
   "results": [
     {
-      "symbol": "TRIA-USDT-SWAP",
-      "max5": 6.95,
-      "n2": 15,
-      "count": 24,
-      "n3": 10,
-      "max15": 9.82,
-      "vol1h": 1400000.0,
-      "spread": 0.088
-    },
-    {
-      "symbol": "CNPY-USDT-SWAP",
-      "max5": 4.26,
-      "n2": 9,
-      "count": 24,
-      "n3": 7,
-      "max15": 9.48,
-      "vol1h": 1000000.0,
-      "spread": 0.099
-    },
-    {
       "symbol": "BTW-USDT-SWAP",
-      "max5": 3.91,
-      "n2": 11,
+      "max5": 6.04,
+      "n2": 16,
       "count": 24,
-      "n3": 3,
-      "max15": 7.62,
-      "vol1h": 3700000.0,
-      "spread": 0.036
+      "n3": 12,
+      "max15": 10.86,
+      "vol1h": 9100000.0,
+      "spread": 0.064
     },
     {
-      "symbol": "MINA-USDT-SWAP",
-      "max5": 3.03,
-      "n2": 2,
+      "symbol": "TRIA-USDT-SWAP",
+      "max5": 5.01,
+      "n2": 16,
       "count": 24,
-      "n3": 1,
-      "max15": 5.88,
-      "vol1h": 867000.0,
-      "spread": 0.025
-    },
-    {
-      "symbol": "CC-USDT-SWAP",
-      "max5": 3.39,
-      "n2": 2,
-      "count": 24,
-      "n3": 1,
-      "max15": 4.5,
-      "vol1h": 760000.0,
-      "spread": 0.009
+      "n3": 8,
+      "max15": 7.77,
+      "vol1h": 1200000.0,
+      "spread": 0.059
     },
     {
       "symbol": "HOME-USDT-SWAP",
-      "max5": 2.78,
-      "n2": 3,
+      "max5": 4.91,
+      "n2": 12,
       "count": 24,
-      "n3": 0,
-      "max15": 3.68,
-      "vol1h": 6400000.0,
-      "spread": 0.01
+      "n3": 3,
+      "max15": 6.91,
+      "vol1h": 12100000.0,
+      "spread": 0.021
+    },
+    {
+      "symbol": "CNPY-USDT-SWAP",
+      "max5": 4.03,
+      "n2": 6,
+      "count": 24,
+      "n3": 2,
+      "max15": 4.85,
+      "vol1h": 510000.0,
+      "spread": 0.081
+    },
+    {
+      "symbol": "TURBO-USDT-SWAP",
+      "max5": 3.56,
+      "n2": 5,
+      "count": 24,
+      "n3": 1,
+      "max15": 4.23,
+      "vol1h": 666000.0,
+      "spread": 0.019
+    },
+    {
+      "symbol": "RIVER-USDT-SWAP",
+      "max5": 3.15,
+      "n2": 2,
+      "count": 24,
+      "n3": 1,
+      "max15": 3.31,
+      "vol1h": 2300000.0,
+      "spread": 0.033
     }
   ],
   "values_precision": "original_printed_report",
@@ -81,5 +81,5 @@
     16,
     20
   ],
-  "daily_report_count": 2
+  "daily_report_count": 3
 }
