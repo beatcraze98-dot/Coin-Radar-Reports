@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "radar": "COİN RADAR",
+  "market": "OKX USDT perpetual",
+  "generated_at": "2027-01-02T08:25:00+03:00",
+  "source_run_id": "53253977041",
+  "scanned_count": 85,
+  "qualified_count": 5,
+  "listed_count": 5,
+  "excluded_or_unavailable_count": 80,
+  "results": [
+    {
+      "symbol": "AVNT-USDT-SWAP",
+      "max5": 5.4,
+      "n2": 13,
+      "count": 24,
+      "n3": 4,
+      "max15": 6.73,
+      "vol1h": 4099999.9999999995,
+      "spread": 0.042
+    },
+    {
+      "symbol": "BTW-USDT-SWAP",
+      "max5": 8.48,
+      "n2": 7,
+      "count": 24,
+      "n3": 3,
+      "max15": 9.54,
+      "vol1h": 5000000.0,
+      "spread": 0.04
+    },
+    {
+      "symbol": "JELLYJELLY-USDT-SWAP",
+      "max5": 4.93,
+      "n2": 4,
+      "count": 24,
+      "n3": 3,
+      "max15": 7.3,
+      "vol1h": 672000.0,
+      "spread": 0.028
+    },
+    {
+      "symbol": "ZAMA-USDT-SWAP",
+      "max5": 8.5,
+      "n2": 1,
+      "count": 24,
+      "n3": 1,
+      "max15": 10.46,
+      "vol1h": 1200000.0,
+      "spread": 0.03
+    },
+    {
+      "symbol": "STRK-USDT-SWAP",
+      "max5": 2.82,
+      "n2": 1,
+      "count": 24,
+      "n3": 0,
+      "max15": 3.38,
+      "vol1h": 11000000.0,
+      "spread": 0.013
+    }
+  ],
+  "values_precision": "original_printed_report",
+  "volume_is_rounded": true,
+  "schedule_timezone": "Europe/Istanbul",
+  "schedule_hours": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20
+  ],
+  "daily_report_count": 3
+}
